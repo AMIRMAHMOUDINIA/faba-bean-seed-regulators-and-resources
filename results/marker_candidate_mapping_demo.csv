@@ -1,0 +1,5 @@
+marker_id,chromosome,position_bp,trait,nearest_candidate,marker_support_score_x,candidate_gene,peak_stage,dynamic_range,stage_specificity,marker_support_score_y,regulator_like_score,shortlist_score,data_status
+Vf_marker_001,chr1,12850000,seed protein content,VfWRI1_demo,0.78,VfWRI1_demo,storage_accumulation,2.373425,1.7668143223509747,0.78,1.0,1.5608632941407243,synthetic_demo
+Vf_marker_002,chr2,88210000,seed weight,VfSWEET_storage_demo,0.74,VfSWEET_storage_demo,storage_accumulation,1.5448250000000001,1.6231934296654056,0.74,0.45,1.1426784888230435,synthetic_demo
+Vf_marker_003,chr3,451200000,storage protein accumulation,VfLEGUMIN_demo,0.7,VfLEGUMIN_demo,maturation,3.5976749999999997,1.803200690106258,0.7,0.45,1.8309921587244393,synthetic_demo
+Vf_marker_004,chr4,239000000,maturation timing,VfABI3_demo,0.83,VfABI3_demo,maturation,2.5176499999999997,1.5937052373105445,0.83,1.0,1.5797002045814252,synthetic_demo

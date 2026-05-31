@@ -1,0 +1,7 @@
+resource_name,resource_type,url,why_useful,workflow_use
+Faba bean genome paper,reference genome publication,https://www.nature.com/articles/s41586-023-05791-5,Genome context for candidate mapping.,Background reading.
+NCBI Hedin2 assembly,genome assembly record,https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_948472305.1/,Assembly metadata and accession tracking.,Version anchor.
+Ensembl Plants Vicia faba,genome browser,https://plants.ensembl.org/Vicia_faba/Info/Index,Gene annotation lookup.,Candidate checks.
+Phytozome Vicia faba,plant genomics portal,https://phytozome-next.jgi.doe.gov/info/Vfaba_v1_1,Comparative genomics and gene families.,Orthology reading.
+LegumeInfo Vicia faba,legume genomics directory,https://data.legumeinfo.org/Vicia/faba/genomes/,Legume-focused genome resources.,Cross-legume context.
+PulseDB Vicia faba,crop genome resource,https://www.pulsedb.org/Analysis/3162712,Annotation and browser links.,Candidate annotation.

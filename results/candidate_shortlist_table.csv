@@ -1,0 +1,15 @@
+candidate_gene,peak_stage,dynamic_range,stage_specificity,marker_support_score,regulator_like_score,shortlist_score,data_status
+VfLEA_demo,desiccation,3.9097999999999997,2.469707149890865,0.35,0.45,1.9966686444748991,synthetic_demo
+VfLEGUMIN_demo,maturation,3.5976749999999997,1.803200690106258,0.7,0.45,1.8309921587244393,synthetic_demo
+VfVICILIN_demo,maturation,3.2079750000000002,1.6947279194069749,0.35,0.45,1.5938394214636042,synthetic_demo
+VfABI3_demo,maturation,2.5176499999999997,1.5937052373105445,0.83,1.0,1.5797002045814252,synthetic_demo
+VfLEC1_demo,early_embryo,2.6171749999999996,1.9294303210942678,0.35,1.0,1.5687649738516813,synthetic_demo
+VfWRI1_demo,storage_accumulation,2.373425,1.7668143223509747,0.78,1.0,1.5608632941407243,synthetic_demo
+VfMYB_flavonoid_demo,cotyledon_expansion,1.755525,1.7617458266922823,0.35,1.0,1.254469540139225,synthetic_demo
+VfSWEET_storage_demo,storage_accumulation,1.5448250000000001,1.6231934296654056,0.74,0.45,1.1426784888230435,synthetic_demo
+VfAAP_transport_demo,storage_accumulation,1.7454250000000002,1.6834443005449111,0.35,0.45,1.1232281891253297,synthetic_demo
+VfNAC_seed_demo,storage_accumulation,1.42405,1.5385069149401898,0.35,1.0,1.0970525904362438,synthetic_demo
+VfOLEOSIN_demo,storage_accumulation,1.6178749999999997,1.5660889043117296,0.35,0.45,1.0554204479916978,synthetic_demo
+VfTT8_seedcoat_demo,storage_accumulation,1.335775,1.4530259055405716,0.35,1.0,1.0491439582743316,synthetic_demo
+VfFUS3_demo,storage_accumulation,1.174525,1.4815839155537534,0.35,1.0,1.0041123005773633,synthetic_demo
+VfVPE_demo,storage_accumulation,1.382175,1.4994309436933193,0.35,0.45,0.9646651170494633,synthetic_demo

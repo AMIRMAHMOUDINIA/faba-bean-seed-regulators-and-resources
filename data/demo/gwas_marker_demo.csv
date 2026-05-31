@@ -1,0 +1,5 @@
+marker_id,chromosome,position_bp,trait,nearest_candidate,marker_support_score
+Vf_marker_001,chr1,12850000,seed protein content,VfWRI1_demo,0.78
+Vf_marker_002,chr2,88210000,seed weight,VfSWEET_storage_demo,0.74
+Vf_marker_003,chr3,451200000,storage protein accumulation,VfLEGUMIN_demo,0.7
+Vf_marker_004,chr4,239000000,maturation timing,VfABI3_demo,0.83
